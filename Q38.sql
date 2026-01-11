@@ -1,0 +1,1 @@
+SELECT * FROM Employees WHERE YEAR(hire_date)=YEAR(CURRENT_DATE);
